@@ -1,0 +1,9 @@
+config_version=5
+
+[application]
+
+config/name="NEON CLASH"
+
+[rendering]
+
+renderer/rendering_method="mobile"
